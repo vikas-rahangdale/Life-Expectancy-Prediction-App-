@@ -1,0 +1,8 @@
+ipykernel
+scikit-learn
+seaborn
+matplotlib
+scipy
+streamlit
+joblib
+
